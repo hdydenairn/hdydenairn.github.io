@@ -6,7 +6,7 @@ My research examines how trade and industrial policies influence natural resourc
 
 I am currently doing my PhD at the [Center of Environmental Economics - Montpellier](https://www.cee-m.fr/), [University of Montpellier](https://economie.edu.umontpellier.fr/) & the [French National Institute for Industrial Environment and Risks](https://www.ineris.fr/fr), studying the externalities from primary and secondary production of critical raw materials.
 
-[CV](https://hdydenairn.github.io/assets/files/cv_nov26.pdf) (Updated November 2026).
+[CV](https://hdydenairn.github.io/assets/files/cv.pdf) (Updated December 2026).
 
 ### Work in Progress
 - How to Build the Urban Mine: Extraction, Recycling and Policy
